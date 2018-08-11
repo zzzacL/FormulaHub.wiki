@@ -1,1 +1,1 @@
-[Back to Home](https://github.com/zzzacL/FormulaHub/wiki/FH-Settings)
+[Back to Home](https://github.com/zzzacL/FormulaHub/wiki)
