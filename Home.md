@@ -1,5 +1,11 @@
-Welcome to the FormulaHub wiki!
+# Welcome to the FormulaHub wiki!
 
-In-program help list:
-<a>#logo</a>
-<a>#logo</a>
+In-program help list, click any of the items to see their function. Each of the formulas within the program will be detailed in the pages below:
+* #logo
+* #help
+* #list
+* * #salist
+* * #vollist
+* * #trilist
+* * #vislist
+* #settings
