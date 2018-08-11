@@ -1,6 +1,8 @@
 ## #salist
 The #salist function displays the area and surface area formulas within the program, this is if you only need a specific list of formulas at one time. The formula names are provided on the left and are written mathematically on the left to help locate the variables.
 
+***
+
 * Traingle · · · · · : A = 1/2b * h
 * Circle · · · · · · · : A = πr^2
 * Trapezoid  · · · : A = 1/2(b1 + b2) * h
